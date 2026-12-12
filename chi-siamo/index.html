@@ -76,11 +76,11 @@ a:hover{text-decoration-thickness:2px}
 
 /* ---------- Dati numerici ---------- */
 .drss-numbers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule-l);margin:0}
-.drss-numbers p{margin:0!important;border-left:1px solid var(--rule-l)}
+.drss-numbers p{margin:0!important;border-left:1px solid var(--rule-l);container-type:inline-size;min-width:0}
 .drss-numbers p:first-child{border-left:0}
 .drss-numbers p a{display:block;height:100%;padding:2.5rem 1.75rem 2.5rem;color:var(--ivory);text-decoration:none;font-size:clamp(1.0625rem,1.3vw,1.3rem);line-height:1.4;transition:background .2s}
 .drss-numbers p:first-child a{padding-left:0}
-.drss-numbers strong{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(5.5rem,12vw,12rem);line-height:.92;letter-spacing:-.03em;color:var(--ivory);margin-bottom:1.25rem;font-variant-numeric:lining-nums}
+.drss-numbers strong{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(3.5rem,6.2vw,7rem);font-size:min(30cqi,10rem);line-height:.92;white-space:nowrap;letter-spacing:-.03em;color:var(--ivory);margin-bottom:1.25rem;font-variant-numeric:lining-nums}
 .drss-numbers p a::after{content:"→";display:block;margin-top:1rem;color:var(--ivory);transition:transform .2s}
 .drss-numbers p a:hover,.drss-numbers p a:focus-visible{background:rgba(246,240,224,.07);text-decoration:none}
 .drss-numbers p a:hover::after{transform:translateX(.5rem)}
