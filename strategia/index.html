@@ -55,7 +55,7 @@ a:hover{text-decoration-thickness:2px}
 .drss-panel--dark{background:var(--bosco)}
 .drss-panel--mid{background:var(--olive)}
 .drss-panel--dark h1,.drss-panel--dark h2,.drss-panel--dark h3,.drss-panel--mid h1,.drss-panel--mid h2,.drss-panel--mid h3,.drss-panel--dark a,.drss-panel--mid a{color:var(--ivory)}
-.drss-panel--dark :focus-visible,.drss-panel--mid :focus-visible,.drss-footer :focus-visible,.wp-block-navigation__responsive-container.is-menu-open :focus-visible{outline-color:var(--ivory)}
+.drss-panel--dark :focus-visible,.drss-panel--mid :focus-visible,footer :focus-visible,.wp-block-navigation__responsive-container.is-menu-open :focus-visible{outline-color:var(--ivory)}
 .drss-panel h2{margin:2.5rem 0 1rem}.drss-panel h2:first-child{margin-top:0}
 .drss-panel p{margin:0 0 1.25rem}
 
@@ -68,8 +68,16 @@ a:hover{text-decoration-thickness:2px}
 .drss-hero p.has-lead-font-size{max-width:34rem}
 @media (prefers-reduced-motion:reduce){.drss-header,.drss-brand{transition:none}}
 
+/* Footer come nella versione approvata */
+footer.wp-block-group{border-top:4px solid var(--wheat)}
+.drss-footer-cols{gap:3rem}
+.drss-footer-label{text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:var(--sand);margin-bottom:.6rem}
+.drss-footer-cols a{text-decoration:none}.drss-footer-cols a:hover{text-decoration:underline;text-decoration-thickness:2px}
+footer.wp-block-group a:focus-visible{outline-color:#fff}
+
 .has-display-font-size{font-size:clamp(3rem,6.2vw,6.5rem)}.has-small-font-size{font-size:.875rem}.has-h3-font-size{font-size:clamp(1.35rem,2vw,1.75rem)}
 .wp-block-columns{display:flex;gap:3rem;flex-wrap:wrap}.wp-block-column{flex:1 1 220px}
+:root{--wp--preset--spacing--30:1.5rem;--wp--preset--spacing--50:4rem}.has-white-color,.has-white-color *{color:#fff}.has-green-background-color{background:#123524}.has-lead-font-size{font-size:1.25rem}
 .wp-block-list{padding-left:1.25rem}
 .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:99}
 .pv-btn{margin-left:auto}@media(min-width:1100px){.pv-btn{display:none}}@media(max-width:1099px){.pv-nav{display:none}}
@@ -151,7 +159,7 @@ a:hover{text-decoration-thickness:2px}
 </div>
 
 </main>
-<footer class="wp-block-group drss-footer has-ivory-color has-green-background-color has-text-color has-background has-link-color" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)">
+<footer class="wp-block-group has-white-color has-green-background-color has-text-color has-background has-link-color" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)">
 <div class="wp-block-columns drss-footer-cols">
 <div class="wp-block-column" style="flex-basis:34%">
 <p class="has-lead-font-size"><strong>Distretto Rurale del Sud Sardegna – DRSS Scarl</strong></p>
