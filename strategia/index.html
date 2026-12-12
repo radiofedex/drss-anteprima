@@ -1,205 +1,190 @@
 <!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Strategia – Distretto Rurale del Sud Sardegna</title><style>:root{--paper:#FBF7EA}*{box-sizing:border-box}body{margin:0;background:#FBF7EA;color:#1B1F1C;font:18px/1.65 -apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
-h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.15;color:#0A5C3A}
-h1{font-size:clamp(2.2rem,5vw,3.25rem)}h2{font-size:clamp(1.6rem,3vw,2.1rem)}h3{font-size:1.375rem}
-a{color:#12804F}main{padding:0}main.home{padding-top:0}main>*:not(.alignfull){width:100%;max-width:1120px;margin-left:auto;margin-right:auto;padding-left:clamp(1rem,3vw,2.5rem);padding-right:clamp(1rem,3vw,2.5rem);box-sizing:border-box}main>*:not(h1):not(.alignfull):not(.alignwide){padding-right:max(clamp(1rem,3vw,2.5rem),calc(min(100%,1120px) - 760px))}.alignwide{max-width:1120px;margin-left:auto;margin-right:auto;padding-left:1.5rem;padding-right:1.5rem}.alignfull>*{max-width:1120px;margin:0 auto}.has-white-background-color{background:#fff}.alignfull.drss-hero{padding-left:1.5rem;padding-right:1.5rem}.has-green-mid-background-color{background:#12804F}.drss-hero.drss-panel{padding-top:3rem;padding-bottom:3rem}
-.wrap{max-width:1120px;margin:0 auto;padding:0 1.5rem}.has-display-font-size{font-size:clamp(2.8rem,8vw,5.5rem)}.has-lead-font-size{font-size:1.25rem}.has-h3-font-size{font-size:1.6rem}.has-small-font-size{font-size:.875rem}
-header.drss-header{height:6rem;padding:0;position:fixed;top:0;left:0;right:0;z-index:20;transition:height .3s ease,box-shadow .3s ease;background:#F6DC8B;border-bottom:1px solid rgba(10,92,58,.35)}.brand{display:flex;align-items:center;gap:1rem;text-decoration:none}.logoslot{width:3.5rem;height:3.5rem;border:1px dashed #0A5C3A;display:grid;place-items:center;font:600 .65rem/1.1 -apple-system,sans-serif;color:#0A5C3A;text-align:center;letter-spacing:.06em}header .wrap{max-width:none;padding:0 clamp(1rem,3vw,2.5rem);height:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem}header.drss-header.is-compact{height:4rem;box-shadow:0 2px 12px rgba(10,92,58,.18)}header:not(.is-compact) .name{font-size:clamp(1.4rem,2.6vw,2rem)!important}.hspacer{height:6rem}@media(prefers-reduced-motion:reduce){header.drss-header{transition:none}}
-header .name{text-align:left;font-size:clamp(1.25rem,2.2vw,1.65rem);line-height:1.2;white-space:nowrap;font-weight:600;font-family:Georgia,serif;color:#0A5C3A}
-html.has-panels{scroll-snap-type:y mandatory}.drss-panel{scroll-snap-align:start;scroll-snap-stop:always;scroll-margin-top:4rem}html.has-panels footer{scroll-snap-align:end}footer{background:#0A5C3A;color:#fff;padding:4rem 0}footer a{color:#fff}.wp-block-columns{display:flex;gap:3rem;flex-wrap:wrap}.wp-block-column{flex:1 1 200px}
-.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:9}
-.has-green-background-color{background:#0A5C3A}.has-white-color,.has-white-color *{color:#fff}.drss-hero .drss-eyebrow{color:#F6DC8B}
-.menubtn{font:inherit;font-size:.9rem;background:none;border:1px solid #0A5C3A;color:#0A5C3A;padding:.45rem 1rem;cursor:pointer}
-#ov{display:none;position:fixed;inset:0;background:#0A5C3A;color:#fff;z-index:50;overflow:auto;padding:2rem 1.5rem}#ov.open{display:block}
-#ov .x{position:absolute;right:1.5rem;top:1.5rem;background:none;border:1px solid #fff;color:#fff;font:inherit;padding:.45rem 1rem;cursor:pointer}
-#ov ul{list-style:none;padding:0;margin:5rem auto 0;max-width:1120px}#ov li{border-bottom:1px solid rgba(255,255,255,.3)}
-#ov a{display:block;color:#fff;text-decoration:none;font-family:Georgia,serif;font-size:2rem;padding:1rem 0}#ov a[aria-current=page]{text-decoration:underline}
-@media(max-width:700px){header .name{text-align:left;white-space:normal;font-size:1.1rem;max-width:14rem}}
-.banner{position:fixed;left:0;bottom:0;z-index:40;background:#fff3b0;padding:.3rem .8rem;font-size:.72rem;border-top-right-radius:6px}
+<title>Strategia – Distretto Rurale del Sud Sardegna</title><style>@font-face{font-family:Newsreader;font-weight:200 800;font-display:swap;src:url(../assets/fonts/newsreader-var.woff2) format('woff2')}@font-face{font-family:Manrope;font-weight:200 800;font-display:swap;src:url(../assets/fonts/manrope-var.woff2) format('woff2')}
 
-
-:root{--g:#0A5C3A;--gm:#12804F;--brass:#D49A12;--sand:#F6DC8B;--ink:#1B1F1C;--paper:#FBF7EA;--rule:rgba(10,92,58,.28)}
-:focus-visible{outline:3px solid #0A5C3A;outline-offset:3px}
-a{text-underline-offset:.2em;text-decoration-thickness:1px}
-/* Header */
-.drss-header{border-bottom:1px solid var(--rule);background:#fff}
-.drss-header .wp-block-site-title a{text-decoration:none;color:var(--g);font-family:Georgia,serif;letter-spacing:.01em}
-.wp-block-navigation__responsive-container-open{border:1px solid var(--g);padding:.45rem 1rem;color:var(--g)}
-.wp-block-navigation__responsive-container.is-menu-open{background:var(--g);color:#fff}
-.wp-block-navigation__responsive-container.is-menu-open a{font-family:Georgia,serif;font-size:2rem;text-decoration:none}
-/* Tipografia */
-.drss-eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;font-weight:600;margin:0 0 1.5rem}
-.drss-eyebrow::before{content:"";display:block;width:3rem;height:2px;background:var(--brass);margin-bottom:1rem}
-h1.wp-block-post-title,main>h1{margin-bottom:2rem}
-/* Hero */
-.drss-hero{padding:6rem 1.5rem 5.5rem}
-.drss-hero .drss-eyebrow{color:var(--sand)}
-.drss-hero h1{font-size:clamp(2.4rem,5.2vw,4.25rem);max-width:19ch;margin:0 0 2rem;font-weight:400;letter-spacing:-.01em}
-.drss-hero p{max-width:38rem;opacity:1}
-/* Numeri */
-.drss-indicators{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:0 0 4rem;border-bottom:1px solid var(--rule)}
-.drss-indicators p{margin:0;padding:2rem 1.5rem 2rem 0;font-size:.9375rem;line-height:1.45;border-left:0}
-.drss-indicators p+p{padding-left:1.5rem;border-left:1px solid var(--rule)}
-.drss-indicators strong{display:block;font-family:Georgia,serif;font-weight:400;font-size:3.25rem;line-height:1;color:var(--g);margin-bottom:.75rem;font-variant-numeric:lining-nums}
-@media(max-width:700px){.drss-indicators p+p{border-left:0;padding-left:0;border-top:1px solid var(--rule)}}
-/* Frase */
-.drss-statement{margin:3.5rem 0;padding-left:1.75rem;border-left:3px solid var(--brass)}
-.drss-statement p{font-family:Georgia,serif;color:var(--g);line-height:1.5;margin:0}
-/* Elenchi editoriali */
-.drss-priorities{counter-reset:p;list-style:none;padding:0;margin:2rem 0;border-top:1px solid var(--g)}
-.drss-priorities li{counter-increment:p;position:relative;padding:1.4rem 0 1.4rem 4.25rem;margin:0;border-bottom:1px solid var(--rule)}
-.drss-priorities li::before{content:counter(p,decimal-leading-zero);position:absolute;left:0;top:1.4rem;font-family:Georgia,serif;font-size:1.5rem;line-height:1.2;color:var(--g)}
-.drss-priorities li strong{font-family:Georgia,serif;font-weight:400;font-size:1.3rem;color:var(--g)}
-.drss-links li{padding-top:1.1rem;padding-bottom:1.1rem}
-.drss-links li::before{top:1.1rem}
-.drss-links li a{display:block;font-family:Georgia,serif;font-size:1.3rem;text-decoration:none;color:var(--g)}
-.drss-links li a::after{content:"→";float:right;transition:none}
-.drss-links li a:hover{text-decoration:underline}
-.drss-index{margin-top:4rem}
-/* Collegamenti finali */
-.drss-cta{margin:4rem 0 0;border-top:1px solid var(--g)}
-.drss-cta .drss-cta-link{margin:0;border-bottom:1px solid var(--rule);font-family:Georgia,serif;font-size:1.6rem}
-.drss-cta .drss-cta-link a{display:block;padding:1.25rem 0;text-decoration:none;color:var(--g)}
-.drss-cta .drss-cta-link a::after{content:"→";float:right}
-.drss-cta .drss-cta-link a:hover{text-decoration:underline}
-/* Comuni */
-.drss-comuni{columns:3 12rem;column-gap:3rem;list-style:none;padding:0;border-top:1px solid var(--g)}
-.drss-comuni li{padding:.7rem 0;border-bottom:1px solid var(--rule);break-inside:avoid}
-/* Tabelle */
-.wp-block-table table{border-collapse:collapse;width:100%;font-size:.9375rem}
-.wp-block-table th,.wp-block-table td{border-bottom:1px solid var(--rule);padding:.8rem 1rem .8rem 0;text-align:left;vertical-align:top}
-.wp-block-table thead th{border-bottom:2px solid var(--g);color:var(--g);font-weight:700}
-.wp-block-table figcaption{font-size:.875rem;margin-top:.75rem}
-.drss-placeholder{background:#fff3b0;color:#1B1F1C;padding:0 .2em}
-/* Footer */
-footer.wp-block-group{border-top:4px solid var(--brass)}
-.drss-footer-cols{gap:3rem}
-.drss-footer-label{text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:var(--sand);margin-bottom:.6rem}
-.drss-footer-cols a{text-decoration:none}.drss-footer-cols a:hover{text-decoration:underline}
-.drss-hero .drss-eyebrow::before{background:#F6DC8B}
-footer.wp-block-group{border-top-color:#F6DC8B}
-.drss-indicators p a{display:block;color:inherit;text-decoration:none;height:100%}
-.drss-indicators p a::after{content:"→";display:block;margin-top:.75rem;color:#0A5C3A}
-.drss-indicators p a:hover,.drss-indicators p a:focus-visible{text-decoration:underline;text-underline-offset:.2em}
-/* Movimento: attivo solo se l'utente non ha chiesto di ridurlo */
-html{scroll-padding-top:2rem}
-@media (prefers-reduced-motion:no-preference){
-	html{scroll-behavior:smooth}
-	@view-transition{navigation:auto}
-	.drss-header{view-transition-name:drss-header}
-	::view-transition-group(drss-header){animation-duration:0s}
-	::view-transition-old(root){animation:drss-out .2s ease both}
-	::view-transition-new(root){animation:drss-in .4s cubic-bezier(.2,.7,.2,1) both}
-	@keyframes drss-out{to{opacity:0}}
-	@keyframes drss-in{from{opacity:0;transform:translateY(10px)}}
-	.js-reveal .drss-reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
-	.js-reveal .drss-reveal.is-in{opacity:1;transform:none}
-}
-.drss-hero{padding-top:7rem;padding-bottom:6rem}
-.drss-indicators{margin-bottom:0;border-bottom:0}
-.drss-cta{margin-top:0;margin-bottom:2rem;border-top:0}
-/* Intestazione ordinata: logo a sinistra, menu a destra, fissa in alto */
-.drss-header{position:sticky;top:0;z-index:20;padding-top:.9rem!important;padding-bottom:.9rem!important}
-.drss-header .alignwide{align-items:center;min-height:3.5rem}
-.drss-header .wp-block-site-logo img{display:block;max-height:3.5rem;width:auto}
-.drss-header .wp-block-group{gap:1rem;align-items:center}
-.drss-header .wp-block-site-title{font-size:1.05rem!important;line-height:1.2;max-width:15rem;margin:0}
-.drss-header .wp-block-site-title a{font-weight:600}
-.wp-block-navigation__responsive-container-open{font-size:.875rem;letter-spacing:.08em;text-transform:uppercase}
-.admin-bar .drss-header{top:32px}
-/* Pannelli a tutto schermo e barra laterale */
-.drss-panel{min-height:calc(100svh - 4rem);display:flex;flex-direction:column;justify-content:center;box-sizing:border-box}
-.drss-panel>*{width:100%}
-.drss-panel--paper{background:#FBF7EA;padding:4rem 1.5rem}
-.drss-panel--paper .drss-indicators strong{font-size:clamp(3.5rem,7vw,5.5rem)}
-.drss-panel--paper .drss-indicators p{padding-top:2.5rem;padding-bottom:2.5rem}
-.drss-panel--mid{padding:4rem 1.5rem}
-.drss-panel--mid .drss-cta{border-top:1px solid rgba(255,255,255,.5);margin:0}
-.drss-panel--mid .drss-cta .drss-cta-link{border-bottom-color:rgba(255,255,255,.5)}
-.drss-panel--mid .drss-cta .drss-cta-link a{color:#fff;font-size:clamp(1.5rem,3vw,2.25rem);padding:1.75rem 0}
-.drss-rail{position:fixed;right:1rem;top:50%;transform:translateY(-50%);z-index:30;background:#fff;border:1px solid #0A5C3A;border-radius:999px;padding:.6rem .45rem}
-.drss-rail ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.35rem}
-.drss-rail a{position:relative;display:block;width:1.25rem;height:1.25rem;border-radius:50%;box-sizing:border-box;border:2px solid #0A5C3A;font-size:0;text-decoration:none}
-.drss-rail a::after{content:attr(data-label);position:absolute;right:calc(100% + .9rem);top:50%;transform:translateY(-50%);background:#0A5C3A;color:#fff;font-size:.8rem;line-height:1;white-space:nowrap;padding:.5rem .75rem;border-radius:4px;opacity:0;pointer-events:none}
-.drss-rail a:hover::after,.drss-rail a:focus-visible::after{opacity:1}
-.drss-rail a[aria-current]{background:#0A5C3A}
-.drss-rail a:hover,.drss-rail a:focus-visible{background:#0A5C3A}
-@media(max-width:700px){.drss-rail{right:.35rem}.drss-rail a{width:1rem;height:1rem}}
-@media (prefers-reduced-motion:no-preference){html.has-panels{scroll-snap-type:y mandatory}.drss-panel{scroll-snap-align:start;scroll-snap-stop:always;scroll-margin-top:4rem}html.has-panels footer.wp-block-group{scroll-snap-align:end}}
-/* Barra superiore: altezza fissa, sempre uguale */
-.drss-header{height:4.8rem;box-sizing:border-box;padding-top:0!important;padding-bottom:0!important;display:flex;align-items:center}
-.drss-header>.alignwide{width:100%;min-height:0}
-.drss-header{position:static}
-/* Nome a sinistra, menu a destra, a tutta larghezza */
-.drss-header>.alignwide{max-width:none!important;padding-left:clamp(1rem,3vw,2.5rem);padding-right:clamp(1rem,3vw,2.5rem);box-sizing:border-box}
-.drss-header .wp-block-site-title{font-size:clamp(1.25rem,2.2vw,1.65rem)!important;max-width:none!important;white-space:nowrap}
-@media(max-width:700px){.drss-header .wp-block-site-title{white-space:normal;font-size:1.1rem!important;max-width:14rem!important}}
-
-/* Stati visibili: hover e tastiera */
-:focus-visible{outline:3px solid #0A5C3A;outline-offset:3px;border-radius:2px}
-.drss-hero a:focus-visible,.drss-panel--mid a:focus-visible,footer a:focus-visible,.wp-block-navigation__responsive-container.is-menu-open a:focus-visible,.wp-block-navigation__responsive-container.is-menu-open button:focus-visible{outline-color:#fff}
+:root{--bosco:#123524;--olive:#4E6B2A;--sage:#A9BDA0;--sagel:#E3EAD9;--ivory:#F6F0E0;--sand:#E8DCB8;--wheat:#D9A441;--terra:#A8472F;--ink:#1A2119;
+--rule:rgba(18,53,36,.28);--rule-l:rgba(246,240,224,.38);--pad:clamp(1.25rem,4vw,4rem);--hh:5.25rem;--hh-s:3.75rem;
+--serif:'Newsreader',Georgia,'Times New Roman',serif;--sans:'Manrope',-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:var(--hh-s)}
+body{font-family:var(--sans);font-size:1.0625rem;line-height:1.7;color:var(--ink);background:var(--ivory);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.08;color:var(--bosco);text-wrap:balance}
+h1{font-size:clamp(2.6rem,5vw,5rem)}h2{font-size:clamp(1.9rem,3.2vw,3rem)}h3{font-size:clamp(1.35rem,2vw,1.75rem)}
+p{text-wrap:pretty}
+a{color:var(--olive);text-underline-offset:.22em;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
-.drss-indicators p a{padding:1rem;margin:-1rem;transition:background .2s}
-.drss-indicators p a:hover,.drss-indicators p a:focus-visible{background:#fff;text-decoration:none}
-.drss-indicators p a:hover::after,.drss-indicators p a:focus-visible::after{transform:translateX(.5rem)}
-.drss-indicators p a::after{transition:transform .2s}
-.drss-links li a:hover,.drss-links li a:focus-visible{background:rgba(10,92,58,.08);text-decoration:none}
-.drss-links li a{padding:.4rem .75rem;margin:-.4rem -.75rem}
-.drss-cta .drss-cta-link a{transition:background .2s,padding .2s}
-.drss-cta .drss-cta-link a:hover,.drss-cta .drss-cta-link a:focus-visible{background:rgba(255,255,255,.14);padding-left:1rem;padding-right:1rem;text-decoration:none}
-.wp-block-navigation__responsive-container-open:hover,.wp-block-navigation__responsive-container-open:focus-visible{background:#0A5C3A;color:#fff}
-.wp-block-navigation__responsive-container.is-menu-open a:hover{background:rgba(255,255,255,.12);text-decoration:none}
-.drss-header .wp-block-site-title a:hover{text-decoration:underline;text-decoration-thickness:2px}
-.drss-rail a:hover,.drss-rail a:focus-visible{background:#0A5C3A;transform:scale(1.15)}
-footer a:hover{text-decoration:underline;text-decoration-thickness:2px}
-/* Impaginazione pagine interne */
-main.wp-block-group{padding-left:clamp(1rem,3vw,2.5rem);padding-right:clamp(1rem,3vw,2.5rem)}
-.wp-block-post-title,main>h1{position:relative;padding-top:1.5rem;margin-bottom:3rem;font-size:clamp(2.4rem,5vw,3.75rem);font-weight:400;letter-spacing:-.01em}
-.wp-block-post-title::before,main>h1::before{content:"";position:absolute;top:0;left:0;width:3rem;height:2px;background:#D49A12}
-.wp-block-post-content>h2,main>h2{margin-top:3.5rem;margin-bottom:1.25rem}
-.wp-block-post-content>p,main>p{margin-top:0;margin-bottom:1.4rem}
-.wp-block-post-content>h2:first-child,main>h2:first-child{margin-top:0}
-.wp-block-post-content>.wp-block-table,main>.wp-block-table{margin:1.5rem 0 3rem}
-/* Barra superiore: sabbia, menu a sinistra, nome a destra */
-.drss-header{background:#F6DC8B;border-bottom:1px solid rgba(10,92,58,.35)}
-.drss-header .wp-block-site-title{text-align:left}
-.wp-block-navigation__responsive-container-open{background:transparent}
-/* Barra: grande in cima e quando si risale, compatta quando si scende */
-:root{--hh:6rem;--hh-s:4rem}
-.wp-block-template-part:has(.drss-header){height:var(--hh);position:relative;z-index:20}
-.drss-header{position:fixed!important;top:0;left:0;right:0;height:var(--hh)!important;z-index:20;transition:height .3s ease,box-shadow .3s ease}
+:focus-visible{outline:3px solid var(--bosco);outline-offset:3px;border-radius:2px}
+.drss-placeholder{background:#fff3b0;color:var(--ink);padding:0 .2em}
+.has-lead-font-size{font-size:clamp(1.125rem,1.5vw,1.375rem);line-height:1.6}
+
+/* ---------- Barra superiore ---------- */
+.wp-block-template-part:has(.drss-header){height:var(--hh);position:relative;z-index:30}
+.drss-header{position:fixed;top:0;left:0;right:0;height:var(--hh);background:var(--sand);border-bottom:1px solid var(--rule);z-index:30;display:flex;align-items:center;transition:height .3s ease,box-shadow .3s ease}
 .admin-bar .drss-header{top:32px}
-.drss-header.is-compact{height:var(--hh-s)!important;box-shadow:0 2px 12px rgba(10,92,58,.18)}
-.drss-header .wp-block-site-title{transition:font-size .3s ease}
-.drss-header:not(.is-compact) .wp-block-site-title{font-size:clamp(1.4rem,2.6vw,2rem)!important}
-@media (prefers-reduced-motion:reduce){.drss-header,.drss-header .wp-block-site-title{transition:none}}
-/* Sezioni a tutto schermo su tutte le pagine */
-.drss-panel{padding-left:max(1.5rem,calc((100% - 1120px)/2))!important;padding-right:max(1.5rem,calc((100% - 1120px)/2))!important;padding-top:4.5rem;padding-bottom:4.5rem}
-.drss-panel>*{margin-left:0!important;margin-right:auto!important;max-width:760px!important;width:100%}
-.drss-panel>.drss-indicators,.drss-panel>.drss-cta,.drss-panel>.drss-comuni,.drss-panel>.wp-block-table,.drss-panel>.drss-priorities{max-width:1120px!important}
-.drss-panel>.drss-priorities{max-width:900px!important}
-.drss-panel--white{background:#fff}
-.drss-hero h1{color:#fff}
-.drss-panel--mid h2,.drss-panel--mid h3,.drss-panel--mid a{color:#fff}
-.drss-panel--mid .drss-comuni{border-top-color:rgba(255,255,255,.6)}
-.drss-panel--mid .drss-comuni li{border-bottom-color:rgba(255,255,255,.35)}
-.drss-panel--mid ul:not(.drss-comuni){margin-bottom:2rem}
-.drss-panel .wp-block-table{margin:1.5rem 0 2rem}
-.drss-panel h2{margin-top:2.25rem;margin-bottom:1rem}.drss-panel h2:first-child{margin-top:0}
-.drss-panel--mid .drss-cta .drss-cta-link{max-width:none}
-.drss-header>.alignwide{justify-content:space-between}
+.drss-header.is-compact{height:var(--hh-s);box-shadow:0 1px 0 var(--rule),0 8px 24px -12px rgba(18,53,36,.35)}
+.drss-header__inner{width:100%;display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:0 var(--pad);margin:0!important;max-width:none!important}
+.drss-brandwrap{display:flex;align-items:center;gap:1rem}
+.drss-brand{margin:0;font-family:var(--serif);font-weight:500;font-size:1.4rem;line-height:1.08;letter-spacing:-.005em;transition:font-size .3s ease}
+.drss-brand a{color:var(--bosco);text-decoration:none}
+.drss-header.is-compact .drss-brand{font-size:1.15rem}
+.drss-header .wp-block-site-logo img{display:block;max-height:3.25rem;width:auto}
+.drss-header .wp-block-navigation{font-family:var(--sans);font-size:.875rem;font-weight:600;letter-spacing:.02em}
+.drss-header .wp-block-navigation a{color:var(--bosco);text-decoration:none}
+.drss-header .wp-block-navigation-item a{padding:.5rem 0;display:inline-block;border-bottom:2px solid transparent}
+.drss-header .wp-block-navigation-item a:hover{border-bottom-color:var(--bosco)}
+.drss-header .wp-block-navigation-item.current-menu-item>a,.drss-header .wp-block-navigation-item a[aria-current="page"]{border-bottom-color:var(--terra)}
+.wp-block-navigation__responsive-container-open{background:transparent;border:1px solid var(--bosco);color:var(--bosco);padding:.5rem 1rem;font:600 .8rem/1 var(--sans);letter-spacing:.1em;text-transform:uppercase}
+.wp-block-navigation__responsive-container-open:hover,.wp-block-navigation__responsive-container-open:focus-visible{background:var(--bosco);color:var(--ivory)}
+.wp-block-navigation__responsive-container.is-menu-open{background:var(--bosco);color:var(--ivory)}
+.wp-block-navigation__responsive-container.is-menu-open a{color:var(--ivory);font-family:var(--serif);font-size:clamp(1.8rem,5vw,2.75rem);font-weight:400;letter-spacing:-.01em}
+.wp-block-navigation__responsive-container.is-menu-open a:hover{text-decoration:underline}
+@media(min-width:1100px){
+ .drss-header .wp-block-navigation__responsive-container-open,.drss-header .wp-block-navigation__responsive-container-close{display:none!important}
+ .drss-header .wp-block-navigation__responsive-container{display:block!important;position:static;background:none;color:inherit;padding:0;width:auto;height:auto;overflow:visible}
+ .drss-header .wp-block-navigation__responsive-container-content{display:block;padding:0;overflow:visible}
+ .drss-header .wp-block-navigation__container{display:flex;flex-direction:row;flex-wrap:nowrap;gap:clamp(1rem,1.8vw,2.25rem);align-items:center}
+}
+
+/* ---------- Sezioni a tutto schermo ---------- */
+.drss-panel{position:relative;min-height:calc(100svh - var(--hh-s));display:flex;flex-direction:column;justify-content:center;padding:clamp(3.5rem,9vh,6.5rem) var(--pad)!important;margin:0}
+.drss-panel>*{width:100%;max-width:64rem!important;margin-left:0!important;margin-right:auto!important}
+.drss-panel>.drss-numbers,.drss-panel>.drss-cta,.drss-panel>.drss-comuni,.drss-panel>.wp-block-table,.drss-panel>.drss-priorities{max-width:none!important}
+.drss-panel>.drss-priorities{max-width:68rem!important}
+.drss-panel--paper{background:var(--ivory)}
+.drss-panel--sage{background:var(--sagel);color:var(--ink)}
+.drss-panel--dark,.drss-panel--mid{color:var(--ivory)}
+.drss-panel--dark{background:var(--bosco)}
+.drss-panel--mid{background:var(--olive)}
+.drss-panel--dark h1,.drss-panel--dark h2,.drss-panel--dark h3,.drss-panel--mid h1,.drss-panel--mid h2,.drss-panel--mid h3,.drss-panel--dark a,.drss-panel--mid a{color:var(--ivory)}
+.drss-panel--dark :focus-visible,.drss-panel--mid :focus-visible,.drss-footer :focus-visible,.wp-block-navigation__responsive-container.is-menu-open :focus-visible{outline-color:var(--ivory)}
+.drss-panel h2{margin:2.5rem 0 1rem}.drss-panel h2:first-child{margin-top:0}
+.drss-panel p{margin:0 0 1.25rem}
+
+/* ---------- Hero con motivo delle parcelle ---------- */
+.drss-hero{overflow:hidden;--motif:url(../assets/img/motif-home.svg)}
+.drss-hero--home{--motif:url(../assets/img/motif-home.svg)}.drss-hero--chi-siamo{--motif:url(../assets/img/motif-chi-siamo.svg)}
+.drss-hero--missione{--motif:url(../assets/img/motif-missione.svg)}.drss-hero--territorio{--motif:url(../assets/img/motif-territorio.svg)}
+.drss-hero--strategia{--motif:url(../assets/img/motif-strategia.svg)}.drss-hero--trasparenza{--motif:url(../assets/img/motif-trasparenza.svg)}
+.drss-hero::after{content:"";position:absolute;right:0;top:0;bottom:0;width:min(44vw,820px);background:var(--motif) right center/cover no-repeat;border-left:1px solid var(--rule-l)}
+.drss-hero>*{position:relative;z-index:1;max-width:min(52%,46rem)!important}
+.drss-hero h1{font-size:clamp(2.6rem,5vw,5rem);line-height:1;letter-spacing:-.025em;margin:0 0 2rem;font-weight:400}
+.drss-hero h1.drss-h1-home,.drss-hero .drss-h1-home{font-size:clamp(3rem,6.2vw,6.5rem);line-height:.98}
+.drss-hero p{color:rgba(246,240,224,.92)}
+.drss-hero p.has-lead-font-size{max-width:34rem}
+@media(max-width:999px){
+ .drss-hero{justify-content:flex-start}
+ .drss-hero>*{max-width:none!important}
+ .drss-hero::after{position:relative;display:block;order:3;width:100%;height:clamp(200px,48vw,360px);margin-top:2.5rem;border-left:0;border-top:1px solid var(--rule-l)}
+}
+
+/* ---------- Testo editoriale della home ---------- */
+.drss-editorial{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:2rem;align-content:center}
+.drss-editorial>*{max-width:none!important}
+.drss-editorial>p:first-child{grid-column:1/10;font-family:var(--serif);font-size:clamp(1.6rem,2.9vw,2.75rem);line-height:1.22;letter-spacing:-.01em;color:var(--bosco);margin:0}
+.drss-editorial>p:nth-child(2){grid-column:5/12;margin:3rem 0 0;padding-top:1.5rem;border-top:1px solid var(--rule);font-size:1.0625rem}
+@media(max-width:800px){.drss-editorial>p:first-child,.drss-editorial>p:nth-child(2){grid-column:1/-1}}
+
+/* ---------- Dati numerici ---------- */
+.drss-numbers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule-l);margin:0}
+.drss-numbers p{margin:0!important;border-left:1px solid var(--rule-l)}
+.drss-numbers p:first-child{border-left:0}
+.drss-numbers p a{display:block;height:100%;padding:2.5rem 1.75rem 2.5rem;color:var(--ivory);text-decoration:none;font-size:1rem;line-height:1.45;transition:background .2s}
+.drss-numbers p:first-child a{padding-left:0}
+.drss-numbers strong{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(4rem,8.5vw,8.5rem);line-height:.95;letter-spacing:-.03em;color:var(--ivory);margin-bottom:1.25rem;font-variant-numeric:lining-nums}
+.drss-numbers p a::after{content:"→";display:block;margin-top:1rem;color:var(--wheat);transition:transform .2s}
+.drss-numbers p a:hover,.drss-numbers p a:focus-visible{background:rgba(246,240,224,.07);text-decoration:none}
+.drss-numbers p a:hover::after{transform:translateX(.5rem)}
+@media(max-width:900px){.drss-numbers{grid-template-columns:repeat(2,1fr)}.drss-numbers p:nth-child(3){border-left:0}.drss-numbers p:nth-child(n+3){border-top:1px solid var(--rule-l)}.drss-numbers p:nth-child(3) a{padding-left:0}}
+@media(max-width:560px){.drss-numbers{grid-template-columns:1fr}.drss-numbers p{border-left:0!important;border-top:1px solid var(--rule-l)}.drss-numbers p a{padding-left:0!important}}
+
+/* ---------- Collegamenti in righe ---------- */
+.drss-cta{margin:0;border-top:1px solid var(--bosco)}
+.drss-panel--mid .drss-cta{border-top-color:var(--rule-l)}
+.drss-cta .drss-cta-link{margin:0!important;border-bottom:1px solid var(--rule);font-family:var(--serif);font-size:clamp(1.8rem,3.6vw,3.25rem);line-height:1.1;letter-spacing:-.015em}
+.drss-panel--mid .drss-cta .drss-cta-link{border-bottom-color:var(--rule-l)}
+.drss-cta .drss-cta-link a{display:flex;justify-content:space-between;align-items:center;padding:1.6rem 0;color:var(--bosco);text-decoration:none;transition:background .2s,padding .2s}
+.drss-panel--mid .drss-cta .drss-cta-link a{color:var(--ivory)}
+.drss-cta .drss-cta-link a::after{content:"→";color:var(--terra);font-family:var(--sans);font-size:.7em}
+.drss-panel--mid .drss-cta .drss-cta-link a::after{color:var(--wheat)}
+.drss-cta .drss-cta-link a:hover,.drss-cta .drss-cta-link a:focus-visible{background:rgba(18,53,36,.07);padding-left:1rem;padding-right:1rem;text-decoration:none}
+.drss-panel--mid .drss-cta .drss-cta-link a:hover{background:rgba(246,240,224,.1)}
+
+/* ---------- Elenchi, Comuni, tabelle ---------- */
+.drss-priorities{counter-reset:p;list-style:none;padding:0;margin:2rem 0;border-top:1px solid var(--bosco)}
+.drss-priorities li{counter-increment:p;position:relative;padding:1.5rem 0 1.5rem 4.5rem;margin:0;border-bottom:1px solid var(--rule)}
+.drss-priorities li::before{content:counter(p,decimal-leading-zero);position:absolute;left:0;top:1.35rem;font-family:var(--serif);font-size:1.75rem;line-height:1.2;color:var(--terra)}
+.drss-priorities li strong{font-family:var(--serif);font-weight:500;font-size:1.4rem;color:var(--bosco);letter-spacing:-.01em}
+.drss-comuni{columns:4 14rem;column-gap:3rem;list-style:none;padding:0;border-top:1px solid var(--rule-l);margin:2rem 0 0}
+.drss-comuni li{padding:.8rem 0;border-bottom:1px solid var(--rule-l);break-inside:avoid;font-family:var(--serif);font-size:1.4rem}
+.drss-panel--mid ul:not(.drss-comuni){margin:0 0 2rem;padding-left:1.25rem}
+.wp-block-table table{border-collapse:collapse;width:100%;font-size:.9375rem}
+.wp-block-table th,.wp-block-table td{border-bottom:1px solid var(--rule);padding:.9rem 1rem .9rem 0;text-align:left;vertical-align:top}
+.wp-block-table thead th{border-bottom:2px solid var(--bosco);color:var(--bosco);font-weight:700;font-size:.8125rem;letter-spacing:.06em;text-transform:uppercase}
+.wp-block-table figcaption{font-size:.875rem;margin-top:.75rem}
+
+/* ---------- Pagine generiche ---------- */
+main.wp-block-group{padding-left:var(--pad);padding-right:var(--pad)}
+.wp-block-post-title{padding-top:1.5rem;margin-bottom:3rem;position:relative}
+.wp-block-post-title::before{content:"";position:absolute;top:0;left:0;width:3rem;height:3px;background:var(--wheat)}
+
+/* ---------- Piè di pagina ---------- */
+.drss-footer{background:var(--bosco);color:var(--ivory);border-top:4px solid var(--wheat);padding-left:var(--pad)!important;padding-right:var(--pad)!important;font-size:.9375rem}
+.drss-footer a{color:var(--ivory);text-decoration:none}.drss-footer a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.drss-footer>*{max-width:none!important}
+.drss-footer-cols{gap:3rem}
+.drss-footer-label{text-transform:uppercase;letter-spacing:.14em;font-weight:700;color:var(--sage);margin-bottom:.6rem;font-size:.75rem}
+.drss-footer strong{font-family:var(--serif);font-weight:500;font-size:1.4rem}
+
+/* ---------- Barra laterale delle sezioni ---------- */
+.drss-rail{position:fixed;right:1rem;top:50%;transform:translateY(-50%);z-index:25;background:var(--ivory);border:1px solid var(--bosco);border-radius:999px;padding:.6rem .45rem}
+.drss-rail ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.35rem}
+.drss-rail a{position:relative;display:block;width:1.15rem;height:1.15rem;border-radius:50%;border:2px solid var(--bosco);font-size:0;text-decoration:none}
+.drss-rail a[aria-current]{background:var(--bosco)}
+.drss-rail a::after{content:attr(data-label);position:absolute;right:calc(100% + .9rem);top:50%;transform:translateY(-50%);background:var(--bosco);color:var(--ivory);font:600 .8rem/1 var(--sans);white-space:nowrap;padding:.55rem .8rem;opacity:0;pointer-events:none}
+.drss-rail a:hover::after,.drss-rail a:focus-visible::after{opacity:1}
+.drss-rail a:hover,.drss-rail a:focus-visible{background:var(--bosco);transform:scale(1.15)}
+@media(max-width:700px){.drss-rail{right:.35rem}.drss-rail a{width:1rem;height:1rem}}
+
+/* ---------- Movimento (solo se non ridotto dall'utente) ---------- */
+@media (prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ html.has-panels{scroll-snap-type:y mandatory}
+ .drss-panel{scroll-snap-align:start;scroll-snap-stop:always;scroll-margin-top:var(--hh-s)}
+ html.has-panels .drss-footer{scroll-snap-align:end}
+ @view-transition{navigation:auto}
+ .drss-header{view-transition-name:drss-header}
+ ::view-transition-group(drss-header){animation-duration:0s}
+ ::view-transition-old(root){animation:drss-out .2s ease both}
+ ::view-transition-new(root){animation:drss-in .4s cubic-bezier(.2,.7,.2,1) both}
+ @keyframes drss-out{to{opacity:0}}
+ @keyframes drss-in{from{opacity:0;transform:translateY(10px)}}
+ .js-reveal .drss-reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+ .js-reveal .drss-reveal.is-in{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){.drss-header,.drss-brand{transition:none}}
+
+.has-display-font-size{font-size:clamp(3rem,6.2vw,6.5rem)}.has-small-font-size{font-size:.875rem}.has-h3-font-size{font-size:clamp(1.35rem,2vw,1.75rem)}
+.wp-block-columns{display:flex;gap:3rem;flex-wrap:wrap}.wp-block-column{flex:1 1 220px}
+.wp-block-list{padding-left:1.25rem}
+.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:99}
+.pv-btn{margin-left:auto}@media(min-width:1100px){.pv-btn{display:none}}@media(max-width:1099px){.pv-nav{display:none}}
+.pv-ov{display:none;position:fixed;inset:0;background:#123524;color:#F6F0E0;z-index:60;overflow:auto;padding:2rem var(--pad)}.pv-ov.open{display:block}
+.pv-ov .x{position:absolute;right:var(--pad);top:1.5rem;background:none;border:1px solid #F6F0E0;color:#F6F0E0;font:600 .8rem/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:.6rem 1rem;cursor:pointer}
+.pv-ov ul{list-style:none;padding:0;margin:5rem 0 0}.pv-ov li{border-bottom:1px solid rgba(246,240,224,.35)}
+.pv-ov a{display:block;color:#F6F0E0;text-decoration:none;font-family:var(--serif);font-size:clamp(1.8rem,5vw,2.75rem);padding:1rem 0}.pv-ov a[aria-current=page]{text-decoration:underline}
+.banner{position:fixed;left:0;bottom:0;z-index:70;background:#fff3b0;padding:.3rem .8rem;font-size:.72rem;border-top-right-radius:6px}
 </style></head><body>
-<a class="skip" href="#main">Vai al contenuto</a><div class="banner">Anteprima statica – i campi gialli [da compilare] sono dati mancanti</div>
-<div class="hspacer"></div><header class="drss-header"><div class="wrap"><a class="brand" href="../"><span class="name">Distretto Rurale del Sud Sardegna</span></a><button class="menubtn" aria-expanded="false" aria-controls="ov" onclick="o(true)">Menu</button></div></header>
-<div id="ov" role="dialog" aria-label="Menu principale"><button class="x" onclick="o(false)">Chiudi</button><nav aria-label="Principale"><ul><li><a href="../">Home</a></li><li><a href="../chi-siamo/">Chi siamo</a></li><li><a href="../missione/">Missione</a></li><li><a href="../territorio/">Territorio</a></li><li><a href="../strategia/" aria-current="page">Strategia</a></li><li><a href="../amministrazione-trasparente/">Amministrazione trasparente</a></li></ul></nav></div>
-<script>function o(v){var e=document.getElementById('ov');e.classList.toggle('open',v);document.querySelector('.menubtn').setAttribute('aria-expanded',v)}document.addEventListener('keydown',function(k){if(k.key==='Escape')o(false)})</script>
+<a class="skip" href="#main">Vai al contenuto</a>
+<div class="wp-block-template-part"><header class="wp-block-group drss-header"><div class="drss-header__inner"><div class="drss-brandwrap"><p class="drss-brand"><a href="../">Distretto Rurale<br>del Sud Sardegna</a></p></div>
+<nav class="wp-block-navigation pv-nav" aria-label="Principale"><ul class="wp-block-navigation__container"><li class="wp-block-navigation-item"><a href="../">Home</a></li><li class="wp-block-navigation-item"><a href="../chi-siamo/">Chi siamo</a></li><li class="wp-block-navigation-item"><a href="../missione/">Missione</a></li><li class="wp-block-navigation-item"><a href="../territorio/">Territorio</a></li><li class="wp-block-navigation-item current-menu-item"><a href="../strategia/" aria-current="page">Strategia</a></li><li class="wp-block-navigation-item"><a href="../amministrazione-trasparente/">Amministrazione trasparente</a></li></ul></nav>
+<button class="wp-block-navigation__responsive-container-open pv-btn" aria-expanded="false" aria-controls="ov" onclick="o(true)">Menu</button></div></header></div>
+<div id="ov" class="pv-ov" role="dialog" aria-label="Menu principale"><button class="x" onclick="o(false)">Chiudi</button><nav aria-label="Principale"><ul><li><a href="../">Home</a></li><li><a href="../chi-siamo/">Chi siamo</a></li><li><a href="../missione/">Missione</a></li><li><a href="../territorio/">Territorio</a></li><li><a href="../strategia/" aria-current="page">Strategia</a></li><li><a href="../amministrazione-trasparente/">Amministrazione trasparente</a></li></ul></nav></div>
 <main id="main">
-<div id="introduzione" class="wp-block-group alignfull drss-hero drss-panel has-white-color has-green-background-color has-text-color has-background">
+<div id="introduzione" class="wp-block-group alignfull drss-panel drss-panel--dark drss-hero drss-hero--strategia has-ivory-color has-green-background-color has-text-color has-background">
 
-<h1 class="wp-block-heading has-white-color has-text-color">Strategia</h1>
+<h1 class="wp-block-heading has-ivory-color has-text-color">Strategia</h1>
 
 
-<p class="has-white-color has-text-color has-lead-font-size">Il Piano di Distretto, deliberato il 12 febbraio 2026, nasce dalla volontà di costruire un sistema agroalimentare locale più competitivo, sostenibile e capace di valorizzare le proprie produzioni, rafforzando la collaborazione tra imprese, istituzioni e comunità locali e il legame tra città e campagna.</p>
+<p class="has-ivory-color has-text-color has-lead-font-size">Il Piano di Distretto, deliberato il 12 febbraio 2026, nasce dalla volontà di costruire un sistema agroalimentare locale più competitivo, sostenibile e capace di valorizzare le proprie produzioni, rafforzando la collaborazione tra imprese, istituzioni e comunità locali e il legame tra città e campagna.</p>
 
 </div>
 
@@ -230,7 +215,7 @@ main.wp-block-group{padding-left:clamp(1rem,3vw,2.5rem);padding-right:clamp(1rem
 </div>
 
 
-<div id="piano" class="wp-block-group alignfull drss-panel drss-panel--mid has-white-color has-green-mid-background-color has-text-color has-background">
+<div id="piano" class="wp-block-group alignfull drss-panel drss-panel--mid has-ivory-color has-green-mid-background-color has-text-color has-background">
 
 <div class="wp-block-group drss-cta">
 
@@ -241,7 +226,7 @@ main.wp-block-group{padding-left:clamp(1rem,3vw,2.5rem);padding-right:clamp(1rem
 </div>
 
 
-<div id="contributi" class="wp-block-group alignfull drss-panel drss-panel--paper">
+<div id="contributi" class="wp-block-group alignfull drss-panel drss-panel--sage has-ink-color has-sage-light-background-color has-text-color has-background">
 
 <h2 class="wp-block-heading">Contributi pubblici ricevuti</h2>
 
@@ -260,7 +245,7 @@ main.wp-block-group{padding-left:clamp(1rem,3vw,2.5rem);padding-right:clamp(1rem
 </div>
 
 </main>
-<footer><div class="wrap">
+<footer class="wp-block-group drss-footer has-ivory-color has-green-background-color has-text-color has-background has-link-color" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)">
 <div class="wp-block-columns drss-footer-cols">
 <div class="wp-block-column" style="flex-basis:34%">
 <p class="has-lead-font-size"><strong>Distretto Rurale del Sud Sardegna – DRSS Scarl</strong></p>
@@ -300,8 +285,11 @@ main.wp-block-group{padding-left:clamp(1rem,3vw,2.5rem);padding-right:clamp(1rem
 <p class="has-small-font-size"><a href="../amministrazione-trasparente/">Amministrazione trasparente</a><br><a href="../informativa-privacy/">Informativa privacy</a></p>
 </div>
 </div>
-</div></footer>
+</footer>
 
+
+<div class="banner">Anteprima statica – i campi gialli [da compilare] sono dati mancanti</div>
+<script>function o(v){var e=document.getElementById('ov');e.classList.toggle('open',v);document.querySelector('.pv-btn').setAttribute('aria-expanded',v)}document.addEventListener('keydown',function(k){if(k.key==='Escape')o(false)})</script>
 <script>(function () {
 	var els = document.querySelectorAll('.drss-indicators strong');
 	if (!els.length || !('IntersectionObserver' in window)) { return; }
@@ -344,7 +332,7 @@ main.wp-block-group{padding-left:clamp(1rem,3vw,2.5rem);padding-right:clamp(1rem
 (function () {
 	var panels = document.querySelectorAll('main .drss-panel[id]');
 	if (panels.length < 2 || !('IntersectionObserver' in window)) { return; }
-	var labels = { introduzione: 'Introduzione', numeri: 'Il Distretto in numeri', percorsi: 'Percorsi del sito', percorso: 'Percorso partecipativo', organizzazione: 'Organizzazione', priorita: 'Le cinque priorità', vocazioni: 'Vocazioni produttive', comuni: 'I 14 Comuni', linee: 'Linee progettuali', piano: 'Piano di Distretto', contributi: 'Contributi pubblici', 'costituzione-regolamenti': 'Costituzione e programmazione', 'atti-bandi': 'Atti, bandi e accesso', testo: 'Informativa' };
+	var labels = { introduzione: 'Introduzione', 'il-distretto': 'Il Distretto', numeri: 'Il Distretto in numeri', percorsi: 'Percorsi del sito', percorso: 'Percorso partecipativo', organizzazione: 'Organizzazione', priorita: 'Le cinque priorità', vocazioni: 'Vocazioni produttive', comuni: 'I 14 Comuni', linee: 'Linee progettuali', piano: 'Piano di Distretto', contributi: 'Contributi pubblici', 'costituzione-regolamenti': 'Costituzione e programmazione', 'atti-bandi': 'Atti, bandi e accesso', testo: 'Informativa' };
 	var nav = document.createElement('nav');
 	nav.className = 'drss-rail';
 	nav.setAttribute('aria-label', 'Sezioni della pagina');
