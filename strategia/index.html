@@ -2,7 +2,7 @@
 <title>Strategia – Distretto Rurale del Sud Sardegna</title><style>:root{--paper:#F7F5EF}*{box-sizing:border-box}body{margin:0;background:#F7F5EF;color:#1B1F1C;font:18px/1.65 -apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
 h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.15;color:#1E4D3A}
 h1{font-size:clamp(2.2rem,5vw,3.25rem)}h2{font-size:clamp(1.6rem,3vw,2.1rem)}h3{font-size:1.375rem}
-a{color:#2F6B4F}main{padding:4rem 0 6rem}main.home{padding-top:0}main>*:not(.alignfull):not(.alignwide){max-width:720px;margin-left:auto;margin-right:auto;padding-left:1.5rem;padding-right:1.5rem}.alignwide{max-width:1120px;margin-left:auto;margin-right:auto;padding-left:1.5rem;padding-right:1.5rem}.alignfull>*{max-width:1120px;margin:0 auto}.alignfull.drss-hero{padding-left:1.5rem;padding-right:1.5rem}
+a{color:#2F6B4F}main{padding:4rem 0 6rem}main.home{padding-top:0}main>*:not(.alignfull):not(.alignwide){max-width:720px;margin-left:auto;margin-right:auto;padding-left:1.5rem;padding-right:1.5rem}.alignwide{max-width:1120px;margin-left:auto;margin-right:auto;padding-left:1.5rem;padding-right:1.5rem}.alignfull>*{max-width:1120px;margin:0 auto}.alignfull.drss-hero{padding-left:1.5rem;padding-right:1.5rem}.has-green-mid-background-color{background:#2F6B4F}.drss-hero.drss-panel{padding-top:3rem;padding-bottom:3rem}
 .wrap{max-width:1120px;margin:0 auto;padding:0 1.5rem}.has-display-font-size{font-size:clamp(2.8rem,8vw,5.5rem)}.has-lead-font-size{font-size:1.25rem}.has-h3-font-size{font-size:1.6rem}.has-small-font-size{font-size:.875rem}
 header.drss-header{padding:.9rem 0;position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid rgba(30,77,58,.28)}.brand{display:flex;align-items:center;gap:1rem;text-decoration:none}.logoslot{width:3.5rem;height:3.5rem;border:1px dashed #1E4D3A;display:grid;place-items:center;font:600 .65rem/1.1 -apple-system,sans-serif;color:#1E4D3A;text-align:center;letter-spacing:.06em}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem}header .name{font-size:1.05rem;line-height:1.2;max-width:15rem;font-weight:600;font-family:Georgia,serif;color:#1E4D3A}
 footer{background:#1E4D3A;color:#fff;padding:4rem 0}footer a{color:#fff}.wp-block-columns{display:flex;gap:3rem;flex-wrap:wrap}.wp-block-column{flex:1 1 200px}
@@ -105,9 +105,26 @@ html{scroll-padding-top:2rem}
 .drss-header .wp-block-site-title a{font-weight:600}
 .wp-block-navigation__responsive-container-open{font-size:.875rem;letter-spacing:.08em;text-transform:uppercase}
 .admin-bar .drss-header{top:32px}
+/* Pannelli a tutto schermo e barra laterale */
+.drss-panel{min-height:calc(100svh - 4.8rem);display:flex;flex-direction:column;justify-content:center;box-sizing:border-box}
+.drss-panel>*{width:100%}
+.drss-panel--paper{background:#F7F5EF;padding:4rem 1.5rem}
+.drss-panel--paper .drss-indicators strong{font-size:clamp(3.5rem,7vw,5.5rem)}
+.drss-panel--paper .drss-indicators p{padding-top:2.5rem;padding-bottom:2.5rem}
+.drss-panel--mid{padding:4rem 1.5rem}
+.drss-panel--mid .drss-cta{border-top:1px solid rgba(255,255,255,.5);margin:0}
+.drss-panel--mid .drss-cta .drss-cta-link{border-bottom-color:rgba(255,255,255,.5)}
+.drss-panel--mid .drss-cta .drss-cta-link a{color:#fff;font-size:clamp(1.5rem,3vw,2.25rem);padding:1.75rem 0}
+.drss-rail{position:fixed;right:1rem;top:50%;transform:translateY(-50%);z-index:30;background:#fff;border:1px solid #1E4D3A;border-radius:999px;padding:.6rem .45rem}
+.drss-rail ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.35rem}
+.drss-rail a{position:relative;display:block;width:1.25rem;height:1.25rem;border-radius:50%;box-sizing:border-box;border:2px solid #1E4D3A;font-size:0;text-decoration:none}
+.drss-rail a[aria-current]{background:#1E4D3A}
+.drss-rail a:hover,.drss-rail a:focus-visible{background:#1E4D3A}
+@media(max-width:700px){.drss-rail{right:.35rem}.drss-rail a{width:1rem;height:1rem}}
+@media (prefers-reduced-motion:no-preference){html.has-panels{scroll-snap-type:y proximity}.drss-panel{scroll-snap-align:start;scroll-margin-top:4.8rem}}
 </style></head><body>
 <a class="skip" href="#main">Vai al contenuto</a><div class="banner">Anteprima statica – i campi gialli [da compilare] sono dati mancanti</div>
-<header class="drss-header"><div class="wrap"><a class="brand" href="../"><span class="logoslot" aria-hidden="true">SPAZIO<br>LOGO</span><span class="name">Distretto Rurale del Sud Sardegna</span></a><button class="menubtn" aria-expanded="false" aria-controls="ov" onclick="o(true)">Menu</button></div></header>
+<header class="drss-header"><div class="wrap"><a class="brand" href="../"><span class="name">Distretto Rurale del Sud Sardegna</span></a><button class="menubtn" aria-expanded="false" aria-controls="ov" onclick="o(true)">Menu</button></div></header>
 <div id="ov" role="dialog" aria-label="Menu principale"><button class="x" onclick="o(false)">Chiudi</button><nav aria-label="Principale"><ul><li><a href="../">Home</a></li><li><a href="../chi-siamo/">Chi siamo</a></li><li><a href="../missione/">Missione</a></li><li><a href="../territorio/">Territorio</a></li><li><a href="../strategia/" aria-current="page">Strategia</a></li><li><a href="../amministrazione-trasparente/">Amministrazione trasparente</a></li></ul></nav></div>
 <script>function o(v){var e=document.getElementById('ov');e.classList.toggle('open',v);document.querySelector('.menubtn').setAttribute('aria-expanded',v)}document.addEventListener('keydown',function(k){if(k.key==='Escape')o(false)})</script>
 <main id="main"><h1>Strategia</h1>
@@ -221,7 +238,7 @@ html{scroll-padding-top:2rem}
 (function () {
 	if (!('IntersectionObserver' in window)) { return; }
 	if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { return; }
-	var items = document.querySelectorAll('main > *:not(.drss-hero), main .drss-priorities li, main .drss-comuni li');
+	var items = document.querySelectorAll('main > *:not(.drss-hero):not(.drss-panel), main .drss-priorities li, main .drss-comuni li');
 	if (!items.length) { return; }
 	document.documentElement.classList.add('js-reveal');
 	items.forEach(function (el, i) {
@@ -234,5 +251,33 @@ html{scroll-padding-top:2rem}
 		});
 	}, { threshold: 0.12, rootMargin: '0px 0px -5% 0px' });
 	items.forEach(function (el) { io.observe(el); });
+})();
+(function () {
+	var panels = document.querySelectorAll('main .drss-panel[id]');
+	if (panels.length < 2 || !('IntersectionObserver' in window)) { return; }
+	var labels = { introduzione: 'Introduzione', numeri: 'Il Distretto in numeri', percorsi: 'Percorsi del sito' };
+	var nav = document.createElement('nav');
+	nav.className = 'drss-rail';
+	nav.setAttribute('aria-label', 'Sezioni della pagina');
+	var ol = document.createElement('ol');
+	var links = {};
+	panels.forEach(function (p) {
+		var li = document.createElement('li'), a = document.createElement('a');
+		a.href = '#' + p.id;
+		a.textContent = labels[p.id] || p.id;
+		a.title = a.textContent;
+		li.appendChild(a); ol.appendChild(li); links[p.id] = a;
+	});
+	nav.appendChild(ol);
+	document.body.appendChild(nav);
+	document.documentElement.classList.add('has-panels');
+	var io = new IntersectionObserver(function (entries) {
+		entries.forEach(function (en) {
+			if (!en.isIntersecting) { return; }
+			Object.keys(links).forEach(function (k) { links[k].removeAttribute('aria-current'); });
+			links[en.target.id].setAttribute('aria-current', 'true');
+		});
+	}, { threshold: 0.55 });
+	panels.forEach(function (p) { io.observe(p); });
 })();
 </script></body></html>
