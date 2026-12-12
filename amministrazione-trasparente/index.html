@@ -4,7 +4,7 @@ h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height
 h1{font-size:clamp(2.2rem,5vw,3.25rem)}h2{font-size:clamp(1.6rem,3vw,2.1rem)}h3{font-size:1.375rem}
 a{color:#2F6B4F}main{padding:4rem 0 6rem}main.home{padding-top:0}main>*:not(.alignfull):not(.alignwide){max-width:720px;margin-left:auto;margin-right:auto;padding-left:1.5rem;padding-right:1.5rem}.alignwide{max-width:1120px;margin-left:auto;margin-right:auto;padding-left:1.5rem;padding-right:1.5rem}.alignfull>*{max-width:1120px;margin:0 auto}.alignfull.drss-hero{padding-left:1.5rem;padding-right:1.5rem}.has-green-mid-background-color{background:#2F6B4F}.drss-hero.drss-panel{padding-top:3rem;padding-bottom:3rem}
 .wrap{max-width:1120px;margin:0 auto;padding:0 1.5rem}.has-display-font-size{font-size:clamp(2.8rem,8vw,5.5rem)}.has-lead-font-size{font-size:1.25rem}.has-h3-font-size{font-size:1.6rem}.has-small-font-size{font-size:.875rem}
-header.drss-header{padding:.9rem 0;position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid rgba(30,77,58,.28)}.brand{display:flex;align-items:center;gap:1rem;text-decoration:none}.logoslot{width:3.5rem;height:3.5rem;border:1px dashed #1E4D3A;display:grid;place-items:center;font:600 .65rem/1.1 -apple-system,sans-serif;color:#1E4D3A;text-align:center;letter-spacing:.06em}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem}header .name{font-size:1.05rem;line-height:1.2;max-width:15rem;font-weight:600;font-family:Georgia,serif;color:#1E4D3A}
+header.drss-header{height:4.8rem;padding:0;position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid rgba(30,77,58,.28)}.brand{display:flex;align-items:center;gap:1rem;text-decoration:none}.logoslot{width:3.5rem;height:3.5rem;border:1px dashed #1E4D3A;display:grid;place-items:center;font:600 .65rem/1.1 -apple-system,sans-serif;color:#1E4D3A;text-align:center;letter-spacing:.06em}header .wrap{height:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem}header .name{font-size:1.05rem;line-height:1.2;max-width:15rem;font-weight:600;font-family:Georgia,serif;color:#1E4D3A}
 footer{background:#1E4D3A;color:#fff;padding:4rem 0}footer a{color:#fff}.wp-block-columns{display:flex;gap:3rem;flex-wrap:wrap}.wp-block-column{flex:1 1 200px}
 .skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:9}
 .has-green-background-color{background:#1E4D3A}.has-white-color,.has-white-color *{color:#fff}.drss-hero .drss-eyebrow{color:#E4D6B0}
@@ -13,7 +13,7 @@ footer{background:#1E4D3A;color:#fff;padding:4rem 0}footer a{color:#fff}.wp-bloc
 #ov .x{position:absolute;right:1.5rem;top:1.5rem;background:none;border:1px solid #fff;color:#fff;font:inherit;padding:.45rem 1rem;cursor:pointer}
 #ov ul{list-style:none;padding:0;margin:5rem auto 0;max-width:1120px}#ov li{border-bottom:1px solid rgba(255,255,255,.3)}
 #ov a{display:block;color:#fff;text-decoration:none;font-family:Georgia,serif;font-size:2rem;padding:1rem 0}#ov a[aria-current=page]{text-decoration:underline}
-.banner{background:#fff3b0;padding:.5rem 1rem;text-align:center;font-size:.8rem}
+.banner{position:fixed;left:0;bottom:0;z-index:40;background:#fff3b0;padding:.3rem .8rem;font-size:.72rem;border-top-right-radius:6px}
 
 
 :root{--g:#1E4D3A;--gm:#2F6B4F;--brass:#A87A1F;--sand:#E4D6B0;--ink:#1B1F1C;--paper:#F7F5EF;--rule:rgba(30,77,58,.28)}
@@ -122,6 +122,11 @@ html{scroll-padding-top:2rem}
 .drss-rail a:hover,.drss-rail a:focus-visible{background:#1E4D3A}
 @media(max-width:700px){.drss-rail{right:.35rem}.drss-rail a{width:1rem;height:1rem}}
 @media (prefers-reduced-motion:no-preference){html.has-panels{scroll-snap-type:y proximity}.drss-panel{scroll-snap-align:start;scroll-margin-top:4.8rem}}
+/* Barra superiore: altezza fissa, sempre uguale */
+.drss-header{height:4.8rem;box-sizing:border-box;padding-top:0!important;padding-bottom:0!important;display:flex;align-items:center}
+.drss-header>.alignwide{width:100%;min-height:0}
+.wp-block-template-part:has(.drss-header){position:sticky;top:0;z-index:20}
+.drss-header{position:static}
 </style></head><body>
 <a class="skip" href="#main">Vai al contenuto</a><div class="banner">Anteprima statica – i campi gialli [da compilare] sono dati mancanti</div>
 <header class="drss-header"><div class="wrap"><a class="brand" href="../"><span class="name">Distretto Rurale del Sud Sardegna</span></a><button class="menubtn" aria-expanded="false" aria-controls="ov" onclick="o(true)">Menu</button></div></header>
